@@ -1,5 +1,9 @@
 # 💉 Intrathecal Morphine Analysis
 
+![Excel](https://img.shields.io/badge/Excel-Office%20365-green?logo=microsoft-excel&logoColor=white)  
+![SQL](https://img.shields.io/badge/SQL-Query-blue?logo=sql&logoColor=white)  
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)  
+
 This project analyses the use of **intrathecal morphine** in theatre, focusing on:
 - Adverse events observed after administration  
 - Additional analgesics required within the first 24 hours  
